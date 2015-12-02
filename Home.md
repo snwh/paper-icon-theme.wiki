@@ -1,1 +1,1 @@
-Welcome to the paper-icon-theme wiki!
+Welcome to the Paper icon theme wiki!
